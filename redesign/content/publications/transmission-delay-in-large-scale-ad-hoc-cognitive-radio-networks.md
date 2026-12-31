@@ -7,6 +7,8 @@ paper: "https://dl.acm.org/doi/abs/10.1145/2248371.2248399"
 scholar: "https://scholar.google.com/citations?view_op=view_citation&user=F8gi4rcAAAAJ&citation_for_view=F8gi4rcAAAAJ:Y0pCki6q_DkC"
 # Metadata source: https://openalex.org/W2005818630
 auto_enrich: true
+# Metadata source: https://openalex.org/W2005818630
+pdf: "https://dl.acm.org/doi/pdf/10.1145/2248371.2248399"
 ---
 
 <!-- Abstract source: https://openalex.org/W2005818630 -->
